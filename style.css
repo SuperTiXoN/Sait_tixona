@@ -1,0 +1,483 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #FFFFFF;
+  color: #212529;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Логотип */
+.logo, .footer-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.logo-white {
+  color: #212529;
+}
+
+.logo-pace {
+  color: #A9C5F3;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background-color: #A9C5F3;
+  color: #212529;
+  border: 2px solid #A9C5F3;
+}
+
+.btn-primary:hover {
+  background-color: #D6D7E3;
+  border-color: #D6D7E3;
+}
+
+.btn-secondary {
+  background-color: #FFEA02;
+  color: #212529;
+  border: 2px solid #FFEA02;
+}
+
+.btn-secondary:hover {
+  background-color: #A7CEFC;
+  border-color: #A7CEFC;
+}
+
+.btn-large {
+  padding: 1rem 3rem;
+  font-size: 1.2rem;
+}
+
+/* Заголовки секций */
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #212529;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 80px;
+  height: 4px;
+  background: #FFEA02;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+  border-bottom: 2px solid #D6D7E3;
+  margin-bottom: 3rem;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #212529;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #A9C5F3;
+}
+
+/* Hero секция */
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #D6D7E3 0%, #A7CEFC 100%);
+  border-radius: 2rem;
+  margin-bottom: 4rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  color: #212529;
+  margin-bottom: 2rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 400;
+}
+
+/* Сетка с хобби */
+.hobbies {
+  margin-bottom: 5rem;
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.hobby-card {
+  background: #FFFFFF;
+  border: 2px solid #D6D7E3;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hobby-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-color: #A9C5F3;
+}
+
+.hobby-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.hobby-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #212529;
+}
+
+.hobby-description {
+  color: #212529;
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+}
+
+/* Секция с любимыми исполнителями (новая) */
+.favorite-artists {
+  margin-bottom: 5rem;
+}
+
+.artists-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.artist-card {
+  background: #A7CEFC;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.artist-card:hover {
+  transform: scale(1.03);
+  background: #FFEA02;
+}
+
+.artist-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.artist-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #212529;
+}
+
+.artist-genre {
+  font-weight: 500;
+  color: #212529;
+  margin-bottom: 0.5rem;
+  opacity: 0.8;
+}
+
+.artist-desc {
+  font-size: 0.95rem;
+  color: #212529;
+}
+
+/* Инструменты */
+.tools {
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+.tools-description {
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  color: #212529;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 колонок */
+  gap: 1.5rem;
+}
+
+.tool-item {
+  background: #A7CEFC;
+  border-radius: 1rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.tool-item:hover {
+  transform: scale(1.05);
+  background: #FFEA02;
+}
+
+.tool-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.tool-name {
+  font-weight: 500;
+  color: #212529;
+}
+
+/* Секция со статистикой */
+.stats-section {
+  margin-bottom: 5rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.stat-card {
+  background: #D6D7E3;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #212529;
+  opacity: 0.8;
+}
+
+/* Отзывы */
+.testimonials {
+  margin-bottom: 5rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.testimonial-card {
+  background: #FFFFFF;
+  border: 2px solid #D6D7E3;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  position: relative;
+}
+
+.testimonial-card::before {
+  content: '"';
+  font-size: 4rem;
+  color: #FFEA02;
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  opacity: 0.3;
+}
+
+.testimonial-text {
+  font-style: italic;
+  margin-bottom: 1rem;
+  color: #212529;
+  position: relative;
+  z-index: 1;
+}
+
+.testimonial-author {
+  font-weight: 600;
+  color: #A9C5F3;
+}
+
+/* CTA секция */
+.cta {
+  text-align: center;
+  padding: 4rem;
+  background: #212529;
+  border-radius: 2rem;
+  margin-bottom: 4rem;
+  color: #FFFFFF;
+}
+
+.cta-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.cta-text {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.9;
+}
+
+.cta .btn-primary {
+  background-color: #FFEA02;
+  border-color: #FFEA02;
+  color: #212529;
+}
+
+.cta .btn-primary:hover {
+  background-color: #A9C5F3;
+  border-color: #A9C5F3;
+}
+
+/* Footer */
+.footer {
+  padding: 3rem 0;
+  border-top: 2px solid #D6D7E3;
+  text-align: center;
+}
+
+.footer-logo {
+  margin-bottom: 1.5rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-link {
+  text-decoration: none;
+  color: #212529;
+  transition: color 0.3s;
+}
+
+.footer-link:hover {
+  color: #A9C5F3;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.social-link {
+  text-decoration: none;
+  color: #212529;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.social-link:hover {
+  color: #FFEA02;
+}
+
+.footer-copyright {
+  color: #212529;
+  opacity: 0.7;
+  font-size: 0.9rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .header {
+      flex-direction: column;
+      gap: 1rem;
+  }
+  
+  .hero-title {
+      font-size: 2rem;
+  }
+  
+  .hobbies-grid,
+  .artists-grid,
+  .testimonials-grid,
+  .stats-grid,
+  .tools-grid {
+      grid-template-columns: 1fr;
+  }
+  
+  .section-title::after {
+      left: 50%;
+      transform: translateX(-50%);
+  }
+  
+  .section-title {
+      text-align: center;
+      display: block;
+  }
+  
+  .nav {
+      flex-wrap: wrap;
+      justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .tools-grid {
+      grid-template-columns: 1fr;
+  }
+}
